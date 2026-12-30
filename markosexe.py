@@ -1,5 +1,5 @@
 import pandas as pd
-import numpy as np
+import prueba_numpy as np
 import re
 import tkinter as tk
 from tkinter import messagebox, ttk
